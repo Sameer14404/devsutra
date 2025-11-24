@@ -1,7 +1,21 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    tailwindcss(),
+  ],
+  theme: {
+  extend: {
+    colors: {
+      sidebar: "#1e1e1e",
+      secondary: "#2a2a2a",
+      border: "#3c3c3c",
+      foreground: "#ffffff",
+      "muted-foreground": "#a5a5a5",
+      primary: "#569cd6",
+    }
+  }
+}
+
 })
